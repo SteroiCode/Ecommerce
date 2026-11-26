@@ -1,0 +1,26 @@
+# Uploaded files (avatars, images uploaded by users)
+uploads/
+admin/uploads/
+
+# Local config override (if you create one)
+config.local.php
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# PHP error logs
+*.log
+php_errors.log
+
+# Node / npm (if ever used)
+node_modules/
+
+# Zip archives
+*.zip
+*.tar.gz
